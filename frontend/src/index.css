@@ -28,6 +28,11 @@
 body {
   font-family: var(--font-family);
   background-color: var(--bg-color);
+  background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.9)), url('/bg.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
   color: var(--text);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
@@ -71,8 +76,10 @@ p {
 
 .sidebar {
   width: 250px;
-  background: var(--surface);
-  border-right: 1px solid var(--border);
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-right: 1px solid var(--glass-border);
   padding: 1.5rem 1rem;
   display: flex;
   flex-direction: column;

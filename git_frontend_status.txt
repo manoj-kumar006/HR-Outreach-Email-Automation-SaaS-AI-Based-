@@ -1,0 +1,30 @@
+﻿On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   frontend/src/App.jsx
+	modified:   frontend/src/index.css
+	modified:   frontend/src/pages/Compose.jsx
+	modified:   frontend/src/pages/Contacts.jsx
+	modified:   frontend/src/pages/Dashboard.jsx
+	modified:   frontend/src/pages/Settings.jsx
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	frontend/src/api/
+	frontend/src/components/
+	frontend/src/pages/Accounts.jsx
+	frontend/src/pages/AdminManage.jsx
+	frontend/src/pages/AdminUsers.jsx
+	frontend/src/pages/CRM.jsx
+	frontend/src/pages/Campaigns.jsx
+	frontend/src/pages/Inbox.jsx
+	frontend/src/pages/Landing.jsx
+	frontend/src/pages/LeadFinder.jsx
+	frontend/src/pages/Login.jsx
+	frontend/src/pages/Signup.jsx
+	frontend/src/pages/Templates.jsx
+
+no changes added to commit (use "git add" and/or "git commit -a")

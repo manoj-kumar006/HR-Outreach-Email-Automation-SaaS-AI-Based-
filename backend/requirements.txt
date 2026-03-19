@@ -4,3 +4,14 @@ google-auth-oauthlib
 google-generativeai
 win10toast
 python-dotenv
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+requests
+beautifulsoup4
+apscheduler
+psycopg2-binary
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart

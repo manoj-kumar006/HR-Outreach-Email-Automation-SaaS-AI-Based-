@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { UserPlus, Search, Trash2, Mail } from 'lucide-react';
 import axios from 'axios';
 import toast from 'react-hot-toast';
+import { getAuthHeader } from '../api/auth';
 
 export default function Contacts() {
     const [contacts, setContacts] = useState([]);
@@ -15,7 +16,7 @@ export default function Contacts() {
 
     const fetchContacts = async () => {
         try {
-            const res = await axios.get('http://127.0.0.1:8000/api/recipients');
+            const res = await axios.get('http://127.0.0.1:8000/api/recipients', { headers: getAuthHeader() });
             setContacts(res.data);
         } catch (err) {
             console.error(err);
@@ -27,7 +28,7 @@ export default function Contacts() {
         e.preventDefault();
         if (!email) return;
         try {
-            await axios.post('http://127.0.0.1:8000/api/recipients', { email, name });
+            await axios.post('http://127.0.0.1:8000/api/recipients', { email, name }, { headers: getAuthHeader() });
             toast.success('Contact added!');
             setEmail('');
             setName('');

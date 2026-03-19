@@ -67,3 +67,31 @@ def analyze_email(subject, sender, body):
             "summary": "Could not analyze",
             "draft_reply": ""
         }
+
+def generate_draft(prompt_text):
+    """Generates an email subject and body based on a user prompt."""
+    prompt = f"""
+    You are an AI Outreach Specialist. Based on the following requirement, generate a professional outreach email.
+    Requirement: {prompt_text}
+    
+    Return a JSON response (strictly valid JSON) with 'subject' and 'body'.
+    
+    JSON Output Format:
+    {{
+        "subject": "String",
+        "body": "String"
+    }}
+    """
+    try:
+        response = model.generate_content(prompt)
+        text = response.text.strip()
+        if "```json" in text:
+            text = text.split("```json")[1].split("```")[0]
+        elif "```" in text:
+            text = text.split("```")[1].split("```")[0]
+            
+        result = json.loads(text.strip())
+        return result
+    except Exception as e:
+        print(f"Error generating draft: {e}")
+        return {"subject": "", "body": f"AI generation failed: {str(e)}"}
